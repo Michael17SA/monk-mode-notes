@@ -1,1 +1,1 @@
-# Monk Mode Notes
+# Monk Mode Notes - Learning Git
